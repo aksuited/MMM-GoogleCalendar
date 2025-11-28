@@ -1,0 +1,288 @@
+/* MMM-GoogleCalendar CSS */
+
+.MMM-GoogleCalendar {
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+.MMM-GoogleCalendar table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.MMM-GoogleCalendar td {
+	padding: 8px;
+	border-bottom: 1px solid #333;
+}
+
+.MMM-GoogleCalendar td.symbol {
+	width: 30px;
+	text-align: center;
+	color: #888;
+}
+
+.MMM-GoogleCalendar td.event {
+	flex-grow: 1;
+}
+
+.MMM-GoogleCalendar .event .title {
+	display: block;
+	font-weight: bold;
+	margin-bottom: 4px;
+}
+
+.MMM-GoogleCalendar .event .location {
+	display: block;
+	font-size: 0.8em;
+	color: #aaa;
+	margin-bottom: 2px;
+}
+
+.MMM-GoogleCalendar .event .location i {
+	margin-right: 4px;
+}
+
+.MMM-GoogleCalendar .event .description {
+	display: block;
+	font-size: 0.8em;
+	color: #999;
+	margin-top: 4px;
+	font-style: italic;
+}
+
+.MMM-GoogleCalendar td.time {
+	text-align: right;
+	width: 120px;
+	color: #aaa;
+	white-space: nowrap;
+}
+
+/* Action buttons for event modification/deletion */
+.MMM-GoogleCalendar td.actions {
+	width: 80px;
+	text-align: center;
+}
+
+.MMM-GoogleCalendar .actions button {
+	background: none;
+	border: none;
+	color: #aaa;
+	cursor: pointer;
+	margin: 0 4px;
+	padding: 4px 8px;
+	font-size: 0.9em;
+	transition: color 0.3s ease;
+}
+
+.MMM-GoogleCalendar .actions button:hover {
+	color: #fff;
+}
+
+.MMM-GoogleCalendar .btn-edit {
+	color: #4a90e2;
+}
+
+.MMM-GoogleCalendar .btn-edit:hover {
+	color: #357abd;
+}
+
+.MMM-GoogleCalendar .btn-delete {
+	color: #e24a4a;
+}
+
+.MMM-GoogleCalendar .btn-delete:hover {
+	color: #bd3535;
+}
+
+/* Create event button */
+.MMM-GoogleCalendar .btn-create-event {
+	display: block;
+	width: 100%;
+	margin-top: 16px;
+	padding: 10px;
+	background-color: #4a90e2;
+	color: white;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	font-size: 0.95em;
+	transition: background-color 0.3s ease;
+}
+
+.MMM-GoogleCalendar .btn-create-event:hover {
+	background-color: #357abd;
+}
+
+.MMM-GoogleCalendar .btn-create-event i {
+	margin-right: 8px;
+}
+
+/* Full day event styling */
+.MMM-GoogleCalendar .full-day-event {
+	background-color: rgba(74, 144, 226, 0.1);
+	padding: 4px;
+	border-left: 3px solid #4a90e2;
+}
+
+/* Fade effect for older events */
+.MMM-GoogleCalendar.fade .event {
+	opacity: 1;
+	transition: opacity 0.5s ease;
+}
+
+/* Error message styling */
+.MMM-GoogleCalendar .error {
+	color: #e24a4a;
+	font-weight: bold;
+	padding: 12px;
+	background-color: rgba(226, 74, 74, 0.1);
+	border-left: 3px solid #e24a4a;
+	border-radius: 4px;
+}
+
+/* Loading message */
+.MMM-GoogleCalendar .loading {
+	color: #aaa;
+	font-style: italic;
+}
+
+/* No events message */
+.MMM-GoogleCalendar .no-events {
+	color: #aaa;
+	text-align: center;
+	padding: 20px;
+}
+
+/* Modal/Form styling (for event creation/editing) */
+.MMM-GoogleCalendar .modal {
+	display: none;
+	position: fixed;
+	z-index: 1000;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0, 0, 0, 0.5);
+}
+
+.MMM-GoogleCalendar .modal.show {
+	display: block;
+}
+
+.MMM-GoogleCalendar .modal-content {
+	background-color: #1a1a1a;
+	margin: 5% auto;
+	padding: 20px;
+	border: 1px solid #444;
+	border-radius: 8px;
+	width: 80%;
+	max-width: 600px;
+}
+
+.MMM-GoogleCalendar .modal-header {
+	font-size: 1.3em;
+	font-weight: bold;
+	margin-bottom: 20px;
+	border-bottom: 1px solid #444;
+	padding-bottom: 10px;
+}
+
+.MMM-GoogleCalendar .modal-close {
+	float: right;
+	font-size: 1.5em;
+	font-weight: bold;
+	cursor: pointer;
+	color: #aaa;
+}
+
+.MMM-GoogleCalendar .modal-close:hover {
+	color: #fff;
+}
+
+.MMM-GoogleCalendar .form-group {
+	margin-bottom: 15px;
+}
+
+.MMM-GoogleCalendar .form-group label {
+	display: block;
+	margin-bottom: 5px;
+	color: #aaa;
+	font-size: 0.9em;
+}
+
+.MMM-GoogleCalendar .form-group input,
+.MMM-GoogleCalendar .form-group textarea {
+	width: 100%;
+	padding: 8px;
+	background-color: #2a2a2a;
+	border: 1px solid #444;
+	border-radius: 4px;
+	color: #fff;
+	font-family: Arial, Helvetica, sans-serif;
+	box-sizing: border-box;
+}
+
+.MMM-GoogleCalendar .form-group textarea {
+	resize: vertical;
+	min-height: 100px;
+}
+
+.MMM-GoogleCalendar .form-group input:focus,
+.MMM-GoogleCalendar .form-group textarea:focus {
+	outline: none;
+	border-color: #4a90e2;
+	background-color: #333;
+}
+
+.MMM-GoogleCalendar .form-actions {
+	display: flex;
+	gap: 10px;
+	justify-content: flex-end;
+	margin-top: 20px;
+	border-top: 1px solid #444;
+	padding-top: 15px;
+}
+
+.MMM-GoogleCalendar .form-actions button {
+	padding: 8px 16px;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	font-size: 0.95em;
+	transition: background-color 0.3s ease;
+}
+
+.MMM-GoogleCalendar .form-actions .btn-submit {
+	background-color: #4a90e2;
+	color: white;
+}
+
+.MMM-GoogleCalendar .form-actions .btn-submit:hover {
+	background-color: #357abd;
+}
+
+.MMM-GoogleCalendar .form-actions .btn-cancel {
+	background-color: #444;
+	color: #aaa;
+}
+
+.MMM-GoogleCalendar .form-actions .btn-cancel:hover {
+	background-color: #555;
+	color: #fff;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+	.MMM-GoogleCalendar td.actions {
+		display: none;
+	}
+
+	.MMM-GoogleCalendar td.time {
+		width: auto;
+		font-size: 0.85em;
+	}
+
+	.MMM-GoogleCalendar .modal-content {
+		width: 95%;
+		margin: 20% auto;
+	}
+}

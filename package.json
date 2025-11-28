@@ -1,0 +1,34 @@
+{
+  "name": "mmm-googlecalendar",
+  "version": "2.0.0",
+  "description": "Google Calendar for MagicMirror² with full write and event creation capabilities",
+  "main": "MMM-GoogleCalendar.js",
+  "scripts": {
+    "start": "node authorize.js",
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/MMM-GoogleCalendar.git"
+  },
+  "keywords": [
+    "MagicMirror",
+    "Google Calendar",
+    "Calendar",
+    "Events"
+  ],
+  "author": "randomBrainstormer, Enhanced by YOUR_NAME",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^131.0.0",
+    "open": "^10.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.52.0",
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  }
+}
